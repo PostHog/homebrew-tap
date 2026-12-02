@@ -10,8 +10,8 @@
 # signed and notarized build, and only the two marker lines for an ad-hoc one.
 # Don't write the marker names anywhere else in this file.
 cask "postpile" do
-  version "0.35.0"
-  sha256 "0d22289919626dcc8d67b49e0772d3d4ff23d756a3881482dc0c041520dba3d3"
+  version "0.36.0"
+  sha256 "33e03030d730d9208cbb9908abf7e9d5adc6198441bdf6aa48c50d046e94b027"
 
   url "https://github.com/PostHog/postpile/releases/download/v#{version}/PostPile-#{version}-mac-arm64.zip"
   name "PostPile"
