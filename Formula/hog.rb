@@ -2,32 +2,32 @@
 class Hog < Formula
   desc "PostHog command line"
   homepage "https://posthog.com/cli"
-  version "1.1.0"
+  version "1.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://releases.posthog.com/hog/v1.1.0/hog-darwin-arm64.tar.gz"
-      mirror "https://github.com/PostHog/posthog/releases/download/hog/v1.1.0/hog-darwin-arm64.tar.gz"
-      sha256 "d896903b3b8cf3cbb2644e71d9db14d551f651c3fd856c1337d45922654b5928"
+      url "https://releases.posthog.com/hog/v1.1.1/hog-darwin-arm64.tar.gz"
+      mirror "https://github.com/PostHog/posthog/releases/download/hog/v1.1.1/hog-darwin-arm64.tar.gz"
+      sha256 "3a1e1f64ecb15f791df170eee36eedda71e3f9d3100fef594e70a62e4f95af22"
     end
     on_intel do
-      url "https://releases.posthog.com/hog/v1.1.0/hog-darwin-x64.tar.gz"
-      mirror "https://github.com/PostHog/posthog/releases/download/hog/v1.1.0/hog-darwin-x64.tar.gz"
-      sha256 "2ae04a7677c450b0ba04521c0360967bfd5d1b52845b257a29f9ef5aafaa575c"
+      url "https://releases.posthog.com/hog/v1.1.1/hog-darwin-x64.tar.gz"
+      mirror "https://github.com/PostHog/posthog/releases/download/hog/v1.1.1/hog-darwin-x64.tar.gz"
+      sha256 "b404e073f33469c95fdb17150c1063bb9f0173a927a31bcf768a3d2177725818"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://releases.posthog.com/hog/v1.1.0/hog-linux-arm64.tar.gz"
-      mirror "https://github.com/PostHog/posthog/releases/download/hog/v1.1.0/hog-linux-arm64.tar.gz"
-      sha256 "2939f430c983b1856abc35969357b46c66d1328edd955f10d81d676ea42836cf"
+      url "https://releases.posthog.com/hog/v1.1.1/hog-linux-arm64.tar.gz"
+      mirror "https://github.com/PostHog/posthog/releases/download/hog/v1.1.1/hog-linux-arm64.tar.gz"
+      sha256 "8c22335d172d7b6fddd325533e4a743b7cde999e62fc159b748f2f3c4d535eba"
     end
     on_intel do
-      url "https://releases.posthog.com/hog/v1.1.0/hog-linux-x64.tar.gz"
-      mirror "https://github.com/PostHog/posthog/releases/download/hog/v1.1.0/hog-linux-x64.tar.gz"
-      sha256 "f24b57bb498a0b3add0d00549b0a2db52bd2678090e9184440846a2307404619"
+      url "https://releases.posthog.com/hog/v1.1.1/hog-linux-x64.tar.gz"
+      mirror "https://github.com/PostHog/posthog/releases/download/hog/v1.1.1/hog-linux-x64.tar.gz"
+      sha256 "8cc4a8549f30bf38650a8c721e0c33562f50610450e482a9b0525cf16a9e3bac"
     end
   end
 
