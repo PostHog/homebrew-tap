@@ -6,29 +6,29 @@ class PosthogCli < Formula
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://releases.posthog.com/posthog-cli/v0.20.3/posthog-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "923bb2d360197c70eec17fe9239e1b90d59f1c317a83c18176572c6648dc541f"
+      sha256 "8dc88dd67e79bb790777dbe020ae560dd64e021a41799ad5baca8dd4c65e84d5"
       mirror "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.3/posthog-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "923bb2d360197c70eec17fe9239e1b90d59f1c317a83c18176572c6648dc541f"
+      sha256 "8dc88dd67e79bb790777dbe020ae560dd64e021a41799ad5baca8dd4c65e84d5"
     end
     if Hardware::CPU.intel?
       url "https://releases.posthog.com/posthog-cli/v0.20.3/posthog-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "d8628103f5cb355106be174feb48e7e50babe28f325c912a214143bd6eeb009e"
+      sha256 "b81f81f03fb5a98cc2d310d2061065ae62818afae3fa36f0493046ed93b11587"
       mirror "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.3/posthog-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "d8628103f5cb355106be174feb48e7e50babe28f325c912a214143bd6eeb009e"
+      sha256 "b81f81f03fb5a98cc2d310d2061065ae62818afae3fa36f0493046ed93b11587"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
       url "https://releases.posthog.com/posthog-cli/v0.20.3/posthog-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d204488a2217ecdcaa8c3bfb5d28b73174cef9d4c1c3a2adc3621c3f3b9e3e08"
+      sha256 "4ba80d33aaa1c399793d5e15ef488cbeb1e0abfff86193496017ef2bf26d8888"
       mirror "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.3/posthog-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d204488a2217ecdcaa8c3bfb5d28b73174cef9d4c1c3a2adc3621c3f3b9e3e08"
+      sha256 "4ba80d33aaa1c399793d5e15ef488cbeb1e0abfff86193496017ef2bf26d8888"
     end
     if Hardware::CPU.intel?
       url "https://releases.posthog.com/posthog-cli/v0.20.3/posthog-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6c96c7dd44b1f8a16ab0d9bf969239d4c09ff20459adc79efb3119980e0d0871"
+      sha256 "5451179116e917a9b63d93131719a6d1cd319e6d6b3ea72e6e9ce36b26d18e3f"
       mirror "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.3/posthog-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6c96c7dd44b1f8a16ab0d9bf969239d4c09ff20459adc79efb3119980e0d0871"
+      sha256 "5451179116e917a9b63d93131719a6d1cd319e6d6b3ea72e6e9ce36b26d18e3f"
     end
   end
   license "MIT"
