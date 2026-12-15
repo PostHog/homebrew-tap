@@ -1,33 +1,34 @@
 class PosthogCli < Formula
   desc "The command line interface for PostHog 🦔"
   homepage "https://posthog.com"
-  version "0.20.2"
+  version "0.20.3"
+  disable! date: "2027-01-18", because: "is replaced by hog", replacement_formula: "posthog/tap/hog"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://releases.posthog.com/posthog-cli/v0.20.2/posthog-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "6c5c6dda4d74f3b1fcaa923415ad4bd398b3ecf781a90117e01f0ab367a0e056"
-      mirror "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.2/posthog-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "6c5c6dda4d74f3b1fcaa923415ad4bd398b3ecf781a90117e01f0ab367a0e056"
+      url "https://releases.posthog.com/posthog-cli/v0.20.3/posthog-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "923bb2d360197c70eec17fe9239e1b90d59f1c317a83c18176572c6648dc541f"
+      mirror "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.3/posthog-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "923bb2d360197c70eec17fe9239e1b90d59f1c317a83c18176572c6648dc541f"
     end
     if Hardware::CPU.intel?
-      url "https://releases.posthog.com/posthog-cli/v0.20.2/posthog-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "91c849ad91c8cba7d431a3b8986156bd967b8524b8af3cb59b78ee72b429b607"
-      mirror "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.2/posthog-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "91c849ad91c8cba7d431a3b8986156bd967b8524b8af3cb59b78ee72b429b607"
+      url "https://releases.posthog.com/posthog-cli/v0.20.3/posthog-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "d8628103f5cb355106be174feb48e7e50babe28f325c912a214143bd6eeb009e"
+      mirror "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.3/posthog-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "d8628103f5cb355106be174feb48e7e50babe28f325c912a214143bd6eeb009e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://releases.posthog.com/posthog-cli/v0.20.2/posthog-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "17c625e0b1dca269ed252899feaaceaac1971548bdc8b20ab001bc32e8d0c998"
-      mirror "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.2/posthog-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "17c625e0b1dca269ed252899feaaceaac1971548bdc8b20ab001bc32e8d0c998"
+      url "https://releases.posthog.com/posthog-cli/v0.20.3/posthog-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d204488a2217ecdcaa8c3bfb5d28b73174cef9d4c1c3a2adc3621c3f3b9e3e08"
+      mirror "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.3/posthog-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d204488a2217ecdcaa8c3bfb5d28b73174cef9d4c1c3a2adc3621c3f3b9e3e08"
     end
     if Hardware::CPU.intel?
-      url "https://releases.posthog.com/posthog-cli/v0.20.2/posthog-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "850f28c97701191530ab3874ff561dc00199810045d68388bfa83128ee764461"
-      mirror "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.2/posthog-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "850f28c97701191530ab3874ff561dc00199810045d68388bfa83128ee764461"
+      url "https://releases.posthog.com/posthog-cli/v0.20.3/posthog-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6c96c7dd44b1f8a16ab0d9bf969239d4c09ff20459adc79efb3119980e0d0871"
+      mirror "https://github.com/PostHog/posthog/releases/download/posthog-cli/v0.20.3/posthog-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6c96c7dd44b1f8a16ab0d9bf969239d4c09ff20459adc79efb3119980e0d0871"
     end
   end
   license "MIT"
