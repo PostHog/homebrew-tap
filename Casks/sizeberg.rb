@@ -8,8 +8,8 @@
 # The workflow deletes the whole block for a Developer ID signed and notarized build, and only the
 # two marker lines for an ad-hoc one. Don't write the marker names anywhere else in this file.
 cask "sizeberg" do
-  version "0.1.10"
-  sha256 "ee4e38448dff7c27a375f1f6b3016bad1f99dc13fa970b8ad4b3efe1610efbcf"
+  version "0.2.0"
+  sha256 "4aeaab3e704fcea1c82c83aef74435d037dfb7f68330e0c60db9a645adb9c80f"
 
   url "https://github.com/PostHog/sizeberg/releases/download/v#{version}/SizeBerg-#{version}-mac-arm64.zip"
   name "SizeBerg"
